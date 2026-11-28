@@ -1,0 +1,17 @@
+[project]
+name = "huffman-coding-python"
+version = "0.1.0"
+description = "This is a curious implementation of the Huffman Coding"
+readme = "README.md"
+authors = [
+    { name = "Washington-Kimani", email = "codefam.dev@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+huffman-coding-python = "huffman_coding_python:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
